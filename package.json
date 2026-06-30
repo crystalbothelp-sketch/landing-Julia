@@ -1,0 +1,30 @@
+{
+  "name": "silvax-docs",
+  "version": "1.0.0",
+  "description": "Portfólio oficial da Silvax. Desenvolvedora especializada em Discord.js e Discord.py.",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node --watch start.js"
+  },
+  "keywords": [
+    "portfolio",
+    "discord",
+    "discord.js",
+    "discord.py",
+    "nodejs",
+    "landing-page",
+    "silvax"
+  ],
+  "author": "Silvax",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "compression": "^1.8.1",
+    "helmet": "^8.1.0"
+  }
+}
